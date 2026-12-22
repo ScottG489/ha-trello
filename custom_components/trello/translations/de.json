@@ -1,0 +1,25 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "boards": {
+                "data": {
+                    "board_ids": "Boardnamen"
+                }
+            },
+            "creds": {
+                "data": {
+                    "api_key": "API-Schlüssel",
+                    "api_token": "API-Token"
+                }
+            },
+            "user": {}
+        }
+    }
+}
